@@ -1,0 +1,37 @@
+# Professional Video Audio Enhancer v3.0
+# ========================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+
+# ── Core Audio Processing ──────────────────
+noisereduce==3.0.3        # background noise removal (spectral subtraction)
+librosa==0.11.0           # audio loading, analysis
+soundfile==0.13.1         # read/write WAV files
+scipy==1.17.1             # signal filtering, EQ, DSP
+numpy==2.4.4              # numerical audio processing
+
+# ── Video Processing ───────────────────────
+moviepy==1.0.3            # extract audio from video, merge back
+                          # ⚠️  must be 1.0.3 — newer versions break moviepy.editor import
+
+# ── Loudness Normalization ─────────────────
+pyloudnorm==0.2.0         # true ITU-R BS.1770 LUFS measurement (YouTube/broadcast standard)
+
+# ── Progress & Utilities ──────────────────
+tqdm==4.67.3              # progress bars
+
+# ── Auto-installed dependencies ───────────
+# (installed automatically with the above — listed for reference)
+# numba                   # JIT compiler used by librosa
+# llvmlite                # backend for numba
+# scikit-learn            # used by librosa
+# joblib                  # parallel processing
+# matplotlib              # used by noisereduce
+# pillow                  # used by moviepy
+# imageio                 # used by moviepy
+# imageio-ffmpeg          # ffmpeg backend for moviepy
+# decorator               # used by librosa
+# audioread               # audio backend for librosa
+# soxr                    # resampling for librosa
+# pydub                   # audio segment processing
+# cffi                    # C bindings for soundfile

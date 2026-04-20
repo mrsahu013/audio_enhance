@@ -1,0 +1,6 @@
+audio/
+venv/
+env/
+__pycache__/
+*.so
+*.mp4
